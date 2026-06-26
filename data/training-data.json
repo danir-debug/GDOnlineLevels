@@ -1,0 +1,22 @@
+[
+  { "input": "hello how are you", "category": 0 },
+  { "input": "hi there friend", "category": 0 },
+  { "input": "hey whats up", "category": 0 },
+  { "input": "good morning", "category": 0 },
+  { "input": "what is geometry dash", "category": 1 },
+  { "input": "tell me about gd", "category": 1 },
+  { "input": "how to play geometry dash", "category": 1 },
+  { "input": "best gd levels", "category": 1 },
+  { "input": "how to beat a level", "category": 2 },
+  { "input": "tips for jumping", "category": 2 },
+  { "input": "practice mode help", "category": 2 },
+  { "input": "difficult level advice", "category": 2 },
+  { "input": "thank you so much", "category": 3 },
+  { "input": "thanks for helping", "category": 3 },
+  { "input": "appreciate your help", "category": 3 },
+  { "input": "you are awesome", "category": 3 },
+  { "input": "goodbye see you later", "category": 4 },
+  { "input": "bye talk to you soon", "category": 4 },
+  { "input": "catch you later", "category": 4 },
+  { "input": "farewell friend", "category": 4 }
+]
