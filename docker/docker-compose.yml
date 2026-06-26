@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  ai-server:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    volumes:
+      - ai-models:/app/models
+      - ai-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  ai-models:
+  ai-data:
